@@ -753,9 +753,9 @@ else if (type === 'send_message' && room_id && phone_number && msg) {
   });
 });
 
+// hey
 
-
-// good Middlewares
+// Middlewares
 app.use(cors()); 
 app.use(express.json());
 app.use(helmet());
@@ -768,7 +768,7 @@ const supabase = createClient(supabaseUrl, supabaseKey);
 
 // Add this function near the top of server.js, after the Supabase setup
 
-
+// hey this
 
 // start event and end event
 
